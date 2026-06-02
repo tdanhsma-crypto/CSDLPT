@@ -40,11 +40,10 @@ Hệ thống bao gồm:
 │   ├── run_demo_normal.js # Kịch bản Demo 1: Đồng bộ điều kiện bình thường
 │   ├── run_demo_stale.js  # Kịch bản Demo 2: Minh họa hiện tượng Stale Read
 │   └── run_demo_failure.js# Kịch bản Demo 3: Giả lập sập node phụ & tự động khôi phục
-├── docs/
-│   ├── project_proposal.md# Đề xuất dự án (Project Proposal)
-│   ├── design_document.md # Tài liệu thiết kế hệ thống (Design Document)
-│   ├── report.md          # Báo cáo học thuật chi tiết (tiếng Việt)
-│   └── demo_script.md     # Kịch bản thuyết trình quay video demo
+├── data/
+│   ├── primary_db.json    #Luu du lieu cua node primary
+│   ├── secondary_1_db.json#Luu du lieu cua node secondary 1
+│   └── secondary_2_db.json#Luu du lieu cua node secondary 2
 ├── results/
 │   ├── replication_log.csv       # Nhật ký đo lường Inconsistency Window thực tế
 │   └── inconsistency_summary.json# File tổng kết các chỉ số hiệu năng (Avg, Min, Max)

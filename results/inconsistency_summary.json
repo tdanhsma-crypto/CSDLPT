@@ -1,0 +1,7 @@
+{
+  "totalUpdates": 23,
+  "avgInconsistencyWindowMs": 2563.52,
+  "maxInconsistencyWindowMs": 6840,
+  "minInconsistencyWindowMs": 78,
+  "staleReadsDetected": 0
+}

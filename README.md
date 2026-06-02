@@ -27,7 +27,7 @@ Hệ thống bao gồm:
 
 ## 3. Cấu trúc thư mục
 
-CSDLPT_TranDucAnh
+```
 ├── src/
 │   ├── config.js          # Định nghĩa hằng số cổng, tần suất đồng bộ và đường dẫn file
 │   ├── database.js        # Helper đọc/ghi dữ liệu JSON an toàn
